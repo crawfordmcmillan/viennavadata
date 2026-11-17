@@ -1,6 +1,6 @@
 # Town of Vienna, Virginia: the Town Council record
 
-Compiled by Vienna VA Data (https://viennavadata.org) from the town's public records system (Legistar). Data as of 2026-11-10. Meetings are listed most recent first.
+Compiled by Vienna VA Data (https://viennavadata.org) from the town's public records system (Legistar). Data as of 2026-11-17. Meetings are listed most recent first.
 Vote values are exactly as the town recorded them: Aye, Nay, Absent, Abstain. A few records have no vote value entered in the town's system.
 Topic labels are unofficial, added by the site to make browsing easier.
 Each item has a page at https://viennavadata.org/item/<item id>.html with links to the official meeting record.
@@ -14,6 +14,7 @@ Meeting page: https://viennavadata.org/meeting/2026-11-09.html
 - Item 38959: Receipt of petitions and communications from the Public that are not on the Agenda.  
           (Limited to 3 minutes per issue and no formal action can be taken this evening) [topic: Procedural]
 - Item 38961: Reports/Presentations [topic: Procedural]
+- Item 39030: Reports/Presentations [topic: Procedural]
 - Item 38962: Report and Inquiries of Council Members [topic: Procedural]
 - Item 38963: Report of the Town Manager [topic: Procedural]
 - Item 38964: Report of the Mayor [topic: Procedural]
