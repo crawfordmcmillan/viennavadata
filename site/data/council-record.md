@@ -1,9 +1,31 @@
 # Town of Vienna, Virginia: the Town Council record
 
-Compiled by Vienna VA Data (https://viennavadata.org) from the town's public records system (Legistar). Data as of 2026-11-17. Meetings are listed most recent first.
+Compiled by Vienna VA Data (https://viennavadata.org) from the town's public records system (Legistar). Data as of 2026-12-02. Meetings are listed most recent first.
 Vote values are exactly as the town recorded them: Aye, Nay, Absent, Abstain. A few records have no vote value entered in the town's system.
 Topic labels are unofficial, added by the site to make browsing easier.
 Each item has a page at https://viennavadata.org/item/<item id>.html with links to the official meeting record.
+
+## Town Council Meeting, 2026-12-07
+Meeting page: https://viennavadata.org/meeting/2026-12-07.html
+- Item 39112: Invocation: Rev. Johnny Kurcina, Christ Church Vienna [topic: Procedural]
+- Item 39113: Pledge of Allegiance to the Flag of the United States of America [topic: Procedural]
+- Item 39114: Roll Call [topic: Procedural]
+- Item 39115: Acceptance of the Minutes: [topic: Minutes]
+- Item 39116: Receipt of petitions and communications from the Public that are not on the Agenda.  
+          (Limited to 3 minutes per issue and no formal action can be taken this evening) [topic: Procedural]
+- Item 39117: (untitled) [topic: Procedural]
+- Item 39118: Reports/Presentations [topic: Procedural]
+- Item 39120: Report and Inquiries of Council Members [topic: Procedural]
+- Item 39121: Report of the Town Manager [topic: Procedural]
+- Item 39128: Presentation of the 2026 Annual Comprehensive Financial Report (ACFR) [topic: Budget, Taxes & Finance]
+- Item 39119: Town Council Priorities 2027 [topic: Governance & Administration]
+- Item 39122: Report of the Mayor [topic: Procedural]
+- Item 39123: Proposals for Additional Items to the Agenda [topic: Procedural]
+- Item 39124: Closed Session Report [topic: Procedural]
+- Item 39127: Regular Business [topic: Procedural]
+- Item 39131: Second Closed Session [topic: Procedural]
+- Item 39129: Meeting Adjournment [topic: Procedural]
+- Item 39130: THE TOWN OF VIENNA IS COMMITTED TO FULL COMPLIANCE WITH THE AMERICANS WITH DISABILITIES ACT STANDARDS. TRANSLATION SERVICES, ASSISTANCE OR ACCOMMODATION REQUESTS FROM PERSONS WITH DISABILITIES ARE TO BE REQUESTED NOT LESS THAN 3 WORKING DAYS BEFORE THE DAY OF THE EVENT. PLEASE CALL (703) 255-6304, OR 711 VIRGINIA RELAY SERVICE FOR THE HEARING IMPAIRED. [topic: Procedural]
 
 ## Town Council Meeting, 2026-11-09
 Meeting page: https://viennavadata.org/meeting/2026-11-09.html
@@ -47,24 +69,30 @@ Meeting page: https://viennavadata.org/meeting/2026-10-26.html
 - Item 38894: Receipt of petitions and communications from the Public that are not on the Agenda.  
           (Limited to 3 minutes per issue and no formal action can be taken this evening) [topic: Procedural]
 - Item 38896: Reports/Presentations [topic: Procedural]
-- Item 38933: (untitled) [topic: Procedural]
 - Item 38897: Report and Inquiries of Council Members [topic: Procedural]
+- Item 38933: (untitled) [topic: Procedural]
 - Item 38916: Vienna250 Recognition/Council Member Anderson [topic: Proclamations & Recognitions]
 - Item 38898: Report of the Town Manager [topic: Procedural]
 - Item 38915: Light Synchronization
 - Item 38899: Report of the Mayor [topic: Procedural]
 - Item 38900: Proposals for Additional Items to the Agenda [topic: Procedural]
 - Item 38901: Closed Session Report [topic: Procedural]
+  Result: 7 Aye. Roll call: Chuck Anderson: Aye; Roy Baldwin: Aye; Doug Francis: Aye; Dann Nash: Aye; Jessica Ramakis: Aye; Howard J. Springsteen: Aye; Linda Colbert: Aye.
 - Item 38902: Public Hearings [topic: Procedural]
 - Item 38903: Consent Agenda [topic: Consent Agenda]
+  Result: 7 Aye. Roll call: Chuck Anderson: Aye; Roy Baldwin: Aye; Doug Francis: Aye; Dann Nash: Aye; Jessica Ramakis: Aye; Howard J. Springsteen: Aye; Linda Colbert: Aye.
 - Item 38909: Referral to the Planning Commission of Proposed Code Amendments: Tree Canopy, Windover Heights Board of Review, Outdoor Dining, and Specialized Instruction [topic: Environment, Trees & Sustainability]
 - Item 38910: Request to set a public hearing for Dec. 7, 2026, for the appeal of a decision by the Board of Architectural Review related to outdoor lighting at 226 Maple Avenue W. [topic: Land Use, Zoning & Development]
 - Item 38908: Improving Wireless Coverage in Vienna - Review Updated Draft Zoning Regulations and Refer to Planning Commission [topic: Land Use, Zoning & Development]
 - Item 38904: Regular Business [topic: Procedural]
 - Item 38907: Community Foundation for Northern Virginia Agreement for Parks & Recreation Fund [topic: Parks & Recreation]
+  Result: 7 Aye. Roll call: Chuck Anderson: Aye; Roy Baldwin: Aye; Doug Francis: Aye; Dann Nash: Aye; Jessica Ramakis: Aye; Howard J. Springsteen: Aye; Linda Colbert: Aye.
 - Item 38905: Return of the Draft 2026 Comprehensive Plan to the Planning Commission for Reconsideration [topic: Land Use, Zoning & Development]
+  Result: 7 Aye. Roll call: Chuck Anderson: Aye; Roy Baldwin: Aye; Doug Francis: Aye; Dann Nash: Aye; Jessica Ramakis: Aye; Howard J. Springsteen: Aye; Linda Colbert: Aye.
 - Item 38906: Motion to Rescind the Motion to Set a Definite Date for a Public Hearing on the Meals Tax Rate [topic: Budget, Taxes & Finance]
+  Result: 2 Aye, 5 Nay. Roll call: Chuck Anderson: Aye; Roy Baldwin: Nay; Doug Francis: Nay; Dann Nash: Nay; Jessica Ramakis: Nay; Howard J. Springsteen: Aye; Linda Colbert: Nay.
 - Item 38914: Second Closed Session [topic: Procedural]
+  Result: 7 Aye. Roll call: Chuck Anderson: Aye; Roy Baldwin: Aye; Doug Francis: Aye; Dann Nash: Aye; Jessica Ramakis: Aye; Howard J. Springsteen: Aye; Linda Colbert: Aye.
 - Item 38912: Meeting Adjournment [topic: Procedural]
 - Item 38913: THE TOWN OF VIENNA IS COMMITTED TO FULL COMPLIANCE WITH THE AMERICANS WITH DISABILITIES ACT STANDARDS. TRANSLATION SERVICES, ASSISTANCE OR ACCOMMODATION REQUESTS FROM PERSONS WITH DISABILITIES ARE TO BE REQUESTED NOT LESS THAN 3 WORKING DAYS BEFORE THE DAY OF THE EVENT. PLEASE CALL (703) 255-6304, OR 711 VIRGINIA RELAY SERVICE FOR THE HEARING IMPAIRED. [topic: Procedural]
 
