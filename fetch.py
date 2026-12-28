@@ -28,7 +28,7 @@ session = requests.Session()
 session.headers["Accept"] = "application/json"
 # Legistar refuses requests that carry only a code library's default name
 # (it answered 403 to python-requests from 2026-12-08), so the job names itself.
-session.headers["User-Agent"] = "weekly-refresh/1.0"
+session.headers["User-Agent"] = "viennavadata/1.0 (viennavadata.org, public records site for Vienna, Virginia)"
 
 
 RETRIES = 4
