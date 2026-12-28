@@ -75,7 +75,7 @@ Meeting page: https://viennavadata.org/meeting/2026-10-26.html
 - Item 38933: (untitled) [topic: Procedural]
 - Item 38916: Vienna250 Recognition/Council Member Anderson [topic: Proclamations & Recognitions]
 - Item 38898: Report of the Town Manager [topic: Procedural]
-- Item 38915: Light Synchronization
+- Item 38915: Light Synchronization [topic: Streets, Sidewalks & Transportation]
 - Item 38899: Report of the Mayor [topic: Procedural]
 - Item 38900: Proposals for Additional Items to the Agenda [topic: Procedural]
 - Item 38901: Closed Session Report [topic: Procedural]
@@ -113,7 +113,7 @@ Meeting page: https://viennavadata.org/meeting/2026-10-05.html
 - Item 38748: Report of the Mayor [topic: Procedural]
 - Item 38744: International Repair Cafe Proclamation [topic: Proclamations & Recognitions]
 - Item 38765: Check Presentation of Ornament Sales to Historic Vienna Inc. [topic: Community, Arts & Events]
-- Item 38766: Unveiling of First Mayor Portrait
+- Item 38766: Unveiling of First Mayor Portrait [topic: Proclamations & Recognitions]
 - Item 38749: Proposals for Additional Items to the Agenda [topic: Procedural]
 - Item 38750: Closed Session Report [topic: Procedural]
 - Item 38752: Consent Agenda [topic: Consent Agenda]
