@@ -26,6 +26,9 @@ REFRESH_DAYS = 180  # re-fetch items and votes for meetings this recent, every r
 
 session = requests.Session()
 session.headers["Accept"] = "application/json"
+# Legistar refuses requests that carry only a code library's default name
+# (it answered 403 to python-requests from 2026-12-08), so the job names itself.
+session.headers["User-Agent"] = "weekly-refresh/1.0"
 
 
 RETRIES = 4
