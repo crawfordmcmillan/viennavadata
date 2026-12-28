@@ -1,6 +1,6 @@
 # Town of Vienna, Virginia: the Town Council record
 
-Compiled by Vienna VA Data (https://viennavadata.org) from the town's public records system (Legistar). Data as of 2026-12-02. Meetings are listed most recent first.
+Compiled by Vienna VA Data (https://viennavadata.org) from the town's public records system (Legistar). Data as of 2026-12-28. Meetings are listed most recent first.
 Vote values are exactly as the town recorded them: Aye, Nay, Absent, Abstain. A few records have no vote value entered in the town's system.
 Topic labels are unofficial, added by the site to make browsing easier.
 Each item has a page at https://viennavadata.org/item/<item id>.html with links to the official meeting record.
@@ -11,9 +11,9 @@ Meeting page: https://viennavadata.org/meeting/2026-12-07.html
 - Item 39113: Pledge of Allegiance to the Flag of the United States of America [topic: Procedural]
 - Item 39114: Roll Call [topic: Procedural]
 - Item 39115: Acceptance of the Minutes: [topic: Minutes]
+- Item 39117: Approval of the Draft Town Council Minutes from October 19th, October 26th, and November 9th. [topic: Minutes]
 - Item 39116: Receipt of petitions and communications from the Public that are not on the Agenda.  
           (Limited to 3 minutes per issue and no formal action can be taken this evening) [topic: Procedural]
-- Item 39117: (untitled) [topic: Procedural]
 - Item 39118: Reports/Presentations [topic: Procedural]
 - Item 39120: Report and Inquiries of Council Members [topic: Procedural]
 - Item 39121: Report of the Town Manager [topic: Procedural]
@@ -42,8 +42,10 @@ Meeting page: https://viennavadata.org/meeting/2026-11-09.html
 - Item 38964: Report of the Mayor [topic: Procedural]
 - Item 38965: Proposals for Additional Items to the Agenda [topic: Procedural]
 - Item 38966: Closed Session Report [topic: Procedural]
+  Result: 7 Aye. Roll call: Chuck Anderson: Aye; Roy Baldwin: Aye; Doug Francis: Aye; Dann Nash: Aye; Jessica Ramakis: Aye; Howard J. Springsteen: Aye; Linda Colbert: Aye.
 - Item 38967: Public Hearings [topic: Procedural]
 - Item 38971: Public Hearing on the Town’s 2027 Legislative Agenda [topic: Grants & Intergovernmental]
+  Result: 7 Aye. Roll call: Chuck Anderson: Aye; Roy Baldwin: Aye; Doug Francis: Aye; Dann Nash: Aye; Jessica Ramakis: Aye; Howard J. Springsteen: Aye; Linda Colbert: Aye.
 - Item 38968: Consent Agenda [topic: Consent Agenda]
 - Item 38972: Resolution of the Town of Vienna, Virginia Town Council Approving of the Town’s Participation and Submission of Participation Form in the Proposed Settlement of Opioid-Related Claims against Albertsons Companies, Inc. [topic: Grants & Intergovernmental]
 - Item 38970: Request to award Purchase Order for Engineering Study Services for a Safe Streets and Roads For All (SS4A) Safety Action Plan and Neighborhood Safety Study [topic: Streets, Sidewalks & Transportation]
@@ -86,7 +88,7 @@ Meeting page: https://viennavadata.org/meeting/2026-10-26.html
 - Item 38908: Improving Wireless Coverage in Vienna - Review Updated Draft Zoning Regulations and Refer to Planning Commission [topic: Land Use, Zoning & Development]
 - Item 38904: Regular Business [topic: Procedural]
 - Item 38907: Community Foundation for Northern Virginia Agreement for Parks & Recreation Fund [topic: Parks & Recreation]
-  Result: 7 Aye. Roll call: Chuck Anderson: Aye; Roy Baldwin: Aye; Doug Francis: Aye; Dann Nash: Aye; Jessica Ramakis: Aye; Howard J. Springsteen: Aye; Linda Colbert: Aye.
+  Result: 6 Aye, 1 Nay. Roll call: Chuck Anderson: Aye; Roy Baldwin: Aye; Doug Francis: Nay; Dann Nash: Aye; Jessica Ramakis: Aye; Howard J. Springsteen: Aye; Linda Colbert: Aye.
 - Item 38905: Return of the Draft 2026 Comprehensive Plan to the Planning Commission for Reconsideration [topic: Land Use, Zoning & Development]
   Result: 7 Aye. Roll call: Chuck Anderson: Aye; Roy Baldwin: Aye; Doug Francis: Aye; Dann Nash: Aye; Jessica Ramakis: Aye; Howard J. Springsteen: Aye; Linda Colbert: Aye.
 - Item 38906: Motion to Rescind the Motion to Set a Definite Date for a Public Hearing on the Meals Tax Rate [topic: Budget, Taxes & Finance]
