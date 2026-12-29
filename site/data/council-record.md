@@ -1,9 +1,35 @@
 # Town of Vienna, Virginia: the Town Council record
 
-Compiled by Vienna VA Data (https://viennavadata.org) from the town's public records system (Legistar). Data as of 2026-12-28. Meetings are listed most recent first.
+Compiled by Vienna VA Data (https://viennavadata.org) from the town's public records system (Legistar). Data as of 2026-12-29. Meetings are listed most recent first.
 Vote values are exactly as the town recorded them: Aye, Nay, Absent, Abstain. A few records have no vote value entered in the town's system.
 Topic labels are unofficial, added by the site to make browsing easier.
 Each item has a page at https://viennavadata.org/item/<item id>.html with links to the official meeting record.
+
+## Town Council Meeting, 2027-01-04
+Meeting page: https://viennavadata.org/meeting/2027-01-04.html
+- Item 39254: Invocation: Rev. Hope Lee, Vienna Presbyterian Church [topic: Procedural]
+- Item 39255: Pledge of Allegiance to the Flag of the United States of America [topic: Procedural]
+- Item 39256: Roll Call [topic: Procedural]
+- Item 39257: Acceptance of the Minutes: [topic: Minutes]
+- Item 39273: Acceptance of the draft Town Council work session minutes from november 16, 2026 [topic: Minutes]
+- Item 39258: Receipt of petitions and communications from the Public that are not on the Agenda.  
+          (Limited to 3 minutes per issue and no formal action can be taken this evening) [topic: Procedural]
+- Item 39260: Reports/Presentations [topic: Procedural]
+- Item 39261: Report and Inquiries of Council Members [topic: Procedural]
+- Item 39262: Report of the Town Manager [topic: Procedural]
+- Item 39263: Report of the Mayor [topic: Procedural]
+- Item 39259: Boards and Commissions Member Appreciation [topic: Proclamations & Recognitions]
+- Item 39264: Proposals for Additional Items to the Agenda [topic: Procedural]
+- Item 39265: Closed Session Report [topic: Procedural]
+- Item 39267: Consent Agenda [topic: Consent Agenda]
+- Item 39270: Request To Set a Public Hearing for Jan. 25, 2027, Regarding Proposed Amendments to Chapters 17 and 18 of the Town Code [topic: Town Code & Ordinances]
+- Item 39269: Annual Re-adoption of Town Council Electronic Participation Resolution [topic: Governance & Administration]
+- Item 39271: Request To Set a Public Hearing for January 25, 2027, Regarding the 2026 Comprehensive Plan [topic: Land Use, Zoning & Development]
+- Item 39272: Request To Set a Public Hearing for Feb. 1, 2027, Regarding a Request for Modification of Requirements for Parking at 112 Glyndon Street, N.E. (Assal Market Addition) [topic: Land Use, Zoning & Development]
+- Item 39268: Regular Business [topic: Procedural]
+- Item 39276: Second Closed Session [topic: Procedural]
+- Item 39274: Meeting Adjournment [topic: Procedural]
+- Item 39275: THE TOWN OF VIENNA IS COMMITTED TO FULL COMPLIANCE WITH THE AMERICANS WITH DISABILITIES ACT STANDARDS. TRANSLATION SERVICES, ASSISTANCE OR ACCOMMODATION REQUESTS FROM PERSONS WITH DISABILITIES ARE TO BE REQUESTED NOT LESS THAN 3 WORKING DAYS BEFORE THE DAY OF THE EVENT. PLEASE CALL (703) 255-6304, OR 711 VIRGINIA RELAY SERVICE FOR THE HEARING IMPAIRED. [topic: Procedural]
 
 ## Town Council Meeting, 2026-12-07
 Meeting page: https://viennavadata.org/meeting/2026-12-07.html
